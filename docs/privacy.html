@@ -108,47 +108,23 @@
 <body>
     <div class="glass-container">
         <h1>SideLinker Privacy Policy</h1>
-        <div class="subtitle">Effective Date: March 20, 2026</div>
-        <div class="tag">App Store Review Reference Ready (Guideline 5.2.1 + 5.1.2)</div>
-
-        <h2>1. Data Collection & Usage</h2>
-        <p>
-            SideLinker follows a local-first design. We do not collect, store, or transmit personally identifiable
-            information (PII) to our own external servers.
-        </p>
-        <p>
-            Device connection data, local network endpoints, and app configuration are processed on your own devices
-            to enable app features.
-        </p>
-
-        <h2>2. Permissions Disclosure</h2>
-        <p>To provide core functionality, SideLinker may request these permissions:</p>
-        <ul>
-            <li><strong>Local Network:</strong> Used to discover and communicate with your own SideLinker companion service on Mac.</li>
-            <li><strong>Bluetooth:</strong> Used for proximity detection and near-field wake/automation features.</li>
-            <li><strong>iCloud:</strong> Used only to sync status and preferences across your own Apple devices.</li>
-        </ul>
-
-        <h2>3. Third-Party Services</h2>
-        <p>
-            SideLinker uses Apple StoreKit for in-app purchases. Payment and financial information are handled by Apple,
-            subject to Apple's policies.
-        </p>
-
-        <h2>4. Intellectual Property & Ownership Statement</h2>
-        <p>
-            "SideLinker" branding, app content, companion software, and website content are independently created and
-            owned by the individual developer publishing this app through the Apple Developer Program.
-        </p>
-        <p>
-            This app does not include unauthorized third-party copyrighted content, and does not claim affiliation with
-            any unrelated hardware vendor brand.
-        </p>
-
-        <h2>5. Contact</h2>
-        <p>
-            For policy questions or App Review verification requests, please contact us via this App Store Connect review message thread.
-        </p>
+        <div class="subtitle">Effective December 22, 2026 · <a href="privacy-zh.html">简体中文</a></div>
+        <p>The SideLinker developer listed on the App Store provides this policy for SideLinker and its Mac companion. It takes effect on publication.</p>
+        <h2>Connecting your devices</h2>
+        <p>SideLinker lets you control display connections between your iPad and Mac without a SideLinker account. Scanning a QR code imports the Mac’s address and pairing credentials. Keep the code private. Your devices store pairing settings and use the local network, USB or Bluetooth as needed for discovery, commands and connection status. Local networking supports discovery and control. Bluetooth supports proximity detection and wake requests. The online trial service does not require screen images.</p>
+        <p>To distinguish devices, the app generates or reuses a random identifier on your device. At startup it attempts to sync this identifier, device name and model, app version and update time through your iCloud account and send them directly to the paired Mac. For each identifier, the most recently updated profile takes precedence.</p>
+        <h2>Purchases and the free trial</h2>
+        <p>Apple handles App Store transactions and payments. SideLinker checks Apple-signed evidence of Pro access. We do not need your Apple Account password or card number.</p>
+        <p>When you claim, restore or verify a trial, your device sends Apple-signed app and transaction information as needed to our service hosted on Cloudflare. We use Apple DeviceCheck to check eligibility and prevent repeat claims. Our service sends short-lived device tokens to Apple to check a device flag and updates the flag as part of an eligible claim. An eligibility check can leave anti-replay records even if you do not complete the claim.</p>
+        <p>Our database stores app and product identifiers, transaction environment, original transaction ID, start and expiry times, processing and revocation status, versions, eligibility and concurrency records, and digests of proofs and device tokens. These support eligibility checks, duplicate prevention, issuance, recovery and revocation. This flow does not store full Apple-signed proofs or raw device tokens in our trial database. Some records can still be linked to the same purchase or activity on a device.</p>
+        <h2>On your devices and in iCloud</h2>
+        <p>Devices retain transaction evidence for recovery, signed entitlements and state to check access offline or resume an interrupted sync. Cross-device sync requires a compatible paired Mac and the same iCloud account on both devices. Apple’s private CloudKit database can hold pairing credentials, host names, local addresses and ports, device settings, preferences, connection status and entitlements. Trial credentials include the original transaction ID, start and expiry times and revocation status. They are bound to a digest of an iCloud user identifier and a pairing identifier. These identifiers can link records to the same account or pairing. Authorized clients signed in to that iCloud account can access the private records. Our trial server does not directly read your private iCloud database. The paired Mac verifies and caches the credential. Permanent access can also sync through iCloud or a local request between paired devices. In the test environment, Apple-signed purchase proofs can sync as well.</p>
+        <h2>Feedback and diagnostics</h2>
+        <p>Devices may log connection, sync and error details. If you choose to send feedback, the draft includes the app version, device model and OS version. It may attach a temporary file containing available SideLinker logs from the current process. The default lookback is 48 hours. This limits the export range only. Logs may contain device identifiers, host names, network addresses, launch and connection activity, purchase outcomes and error details. Review the draft, remove attachments or cancel before sending. We receive your email address, message and included attachments through this channel only if you send them to us. We use them to respond and troubleshoot. Cloudflare forwards mail sent to our support address to Gmail. Mail providers process delivery information and the support mailbox may retain messages and attachments. If system mail is unavailable, the app may copy the support address and open the system share sheet. Check the recipient before sharing. Please omit passwords, pairing codes and full purchase proofs.</p>
+        <h2>Retention, choices and contact</h2>
+        <p>The trial lasts 72 hours from the original claim. Restoring it does not extend it. Expiry of a trial or eligibility check does not automatically erase the records. Transaction and anti-replay records can persist after expiry for duplicate prevention, recovery and revocation. Our trial database does not automatically purge these records on a fixed schedule. The app does not set an automatic deletion period for support messages or attachments. You can contact us with a request.</p>
+        <p>Apple, Cloudflare and Google may process data outside your region to provide these services. Our trial databases currently run in Asia Pacific. Cloudflare provides a rolling database recovery window of up to 30 days depending on the plan. This does not limit how long records remain in the live database. Providers may also process technical information such as network requests and delivery events for operations and security. Uninstalling the app does not erase server records, Apple purchase history, device flags or iCloud data. Turning off sync does not remove existing copies.</p>
+        <p>We do not use these data for cross-company advertising tracking. You may skip the trial or feedback and manage iCloud access in system settings. Restricting cloud access may prevent trials and sync. For questions, corrections or deletion requests, use Feedback in Settings or contact <a href="mailto:support@inchmirror.studio">SideLinker Support</a>. What we can act on depends on verification, applicable requirements and which records Apple or other providers control. There is no in-app self-service option to erase server trial history.</p>
 
         <div class="footer">
             &copy; 2026 SideLinker. All rights reserved.<br>
