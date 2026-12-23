@@ -8,11 +8,12 @@ SideLinker 是一个为无头 Mac mini 准备的 Sidecar 辅助工具。它解�
 
 ## 下载
 
-- Mac 端最新版：前往 [GitHub Releases](https://github.com/wberry9813/SideLinker-Home/releases) 下载。
-- iPad 端：前往 [App Store](https://apps.apple.com/app/sidelinker/id6760007015) 安装。
+- [下载 SideLinker Mac 1.1.0（42）](https://github.com/wberry9813/SideLinker-Home/releases/download/v1.1.0/SideLinker-Mac-1.1.0-build42-arm64.app.zip) · Apple Silicon，macOS 15.2 或更高版本 · [SHA256](https://github.com/wberry9813/SideLinker-Home/releases/download/v1.1.0/SideLinker-Mac-1.1.0-build42-arm64.app.zip.sha256)
+- [App Store 安装 iOS 1.1.0（42）](https://apps.apple.com/app/sidelinker/id6760007015)
+- [发布说明](https://github.com/wberry9813/SideLinker-Home/releases/tag/v1.1.0) · [旧版 1.0.5（含 Free）](https://github.com/wberry9813/SideLinker-Home/releases/tag/v1.0.5) · [Alpha 1 存档](https://github.com/wberry9813/SideLinker-Home/releases/tag/mac-v1.1.0-alpha.1)
 - [飞书文档](https://vcn1p70mh4sm.feishu.cn/wiki/X6CYwbIjgiivxUkjbLdc1Z5AnPd)。
 
-建议 Mac 端和 iPad 端都保持最新版本。当前推荐 Mac 端版本为 `v1.0.5`。
+已安装 Mac 1.1.0 Alpha 1（42）无需重装。Better 随航基础功能继续免费，有效永久购买继续保留。请在配对后使用同一 iCloud 账号同步权益。
 
 ## 适用场景
 
@@ -45,9 +46,9 @@ SideLinker 不是 Apple Sidecar 的替代品。它是一个辅助工具，用来
 
 ## Mac 端安装
 
-1. 打开 [GitHub Releases](https://github.com/wberry9813/SideLinker-Home/releases)，下载最新的 SideLinker Mac 安装包。
-2. 将 SideLinker 拖入 `Applications` 文件夹。
-3. 首次打开时，如果 macOS 提示安全限制，请在系统设置中允许打开。
+1. 从上方下载完整 Mac ZIP 并解压。旧版的 NEW 提示会打开发布页，需手动升级。
+2. 结束连接并退出旧版。将 SideLinker Mac.app 拖入「应用程序」，同名时选「替换」。旧版名称不同时请勿同时运行。
+3. 保留偏好设置、钥匙串和 iCloud 数据，首次运行按系统提示授权。
 4. 启动后确认菜单栏出现 SideLinker 图标。
 5. 点击菜单栏图标，进入设置页。
 6. 建议开启开机自启，这样 Mac mini 重启后也能自动等待 iPad 连接。

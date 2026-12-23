@@ -66,6 +66,13 @@
             font-size: 17px;
         }
 
+        .hero .links { margin-top: 20px; }
+        .hero .link { padding: 12px 18px; font-size: 15px; font-weight: 600; background: var(--brand-dark); }
+        .hero .link:hover { background: #115e59; }
+        .hero .secondary { color: #115e59; background: white; border: 1px solid #99c9c6; }
+        .hero .secondary:hover { background: #f0fdfa; }
+        .upgrade { font-size: 14px; line-height: 1.6; margin: 14px 0 0; }
+        .upgrade a { color: #115e59; text-underline-offset: 3px; }
         .content {
             padding: 28px;
             display: grid;
@@ -141,15 +148,20 @@
         <section class="hero">
             <h1 class="brand">SideLinker</h1>
             <p class="tagline">A companion utility to streamline iPad and Mac workflows with local-first control.</p>
+            <div class="links">
+                <a class="link" href="https://github.com/wberry9813/SideLinker-Home/releases/download/v1.1.0/SideLinker-Mac-1.1.0-build42-arm64.app.zip">Download Mac 1.1.0 · 下载 Mac 版</a>
+                <a class="link secondary" href="https://apps.apple.com/app/sidelinker/id6760007015">iPad · App Store</a>
+            </div>
+            <p class="upgrade">Apple Silicon · macOS 15.2+ · iOS 1.1.0 (42)<br>
+                <a href="https://github.com/wberry9813/SideLinker-Home/releases/tag/v1.1.0">Release notes</a> · <a href="https://github.com/wberry9813/SideLinker-Home/releases/download/v1.1.0/SideLinker-Mac-1.1.0-build42-arm64.app.zip.sha256">SHA256</a> · <a href="https://github.com/wberry9813/SideLinker-Home/releases/tag/v1.0.5">1.0.5</a> · <a href="https://github.com/wberry9813/SideLinker-Home/releases/tag/mac-v1.1.0-alpha.1">Alpha 1</a>
+            </p>
         </section>
 
         <section class="content">
             <article class="card">
-                <h2>About This Project</h2>
-                <p>
-                    SideLinker is independently developed and maintained by an individual developer. The app and
-                    companion components are original software works and are distributed through the Apple App Store.
-                </p>
+                <h2>Install &amp; update · 安装与升级</h2>
+                <p>Quit the old app. Unzip and move SideLinker Mac.app to Applications. Replace the old copy and keep your settings. Alpha 1 (42) users are up to date.</p>
+                <p lang="zh-Hans" style="margin-top: 10px">退出旧版，解压后将 SideLinker Mac.app 拖入「应用程序」并替换。保留设置和钥匙串。已装 Alpha 1（42）无需重装。</p>
             </article>
 
             <article class="card">
@@ -181,7 +193,7 @@
             <article class="card">
                 <h2>Contact</h2>
                 <p>
-                    For support or review follow-up, please contact us via this App Store Connect review message thread.
+                    For help, use Settings → Pro on your iPad to send feedback. <span lang="zh-Hans">需要帮助时，请在 iPad「设置 → Pro」发送反馈。</span>
                 </p>
             </article>
         </section>
