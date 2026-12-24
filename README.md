@@ -1,5 +1,7 @@
 # SideLinker
 
+[SideLinker 1.1.0 使用指南与常见问题](docs/guide.md) · 三种连接模式、扫码配对和故障排查
+
 SideLinker 是一个为无头 Mac mini 准备的 Sidecar 辅助工具。它解决的核心问题是：当 Mac mini 没有外接显示器时，如何更方便地把 iPad 作为唯一屏幕唤起、连接和管理。
 
 重要说明：无头 Mac mini 使用 iPad 作为唯一屏幕时，SideLinker 需要配合 BetterDisplay 创建并保持虚拟显示器。SideLinker 负责触发、连接和管理流程，BetterDisplay 负责提供无头环境下可用的虚拟屏幕。
