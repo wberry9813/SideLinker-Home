@@ -4,7 +4,7 @@
 
 ## 下载
 
-- **[下载 SideLinker Mac 1.2.0（60）](https://github.com/wberry9813/SideLinker-Home/releases/download/v1.2.0/SideLinker-Mac-1.2.0-60-arm64.app.zip)** · Apple 芯片，macOS 15.2 或更高版本 · [SHA256](https://github.com/wberry9813/SideLinker-Home/releases/download/v1.2.0/SideLinker-Mac-1.2.0-60-arm64.app.zip.sha256)
+- **[下载 SideLinker Mac 1.2.0（60）DMG](https://github.com/wberry9813/SideLinker-Home/releases/download/v1.2.0/SideLinker-Mac-1.2.0-60-arm64.dmg)** · Apple 芯片，macOS 15.2 或更高版本 · [SHA256](https://github.com/wberry9813/SideLinker-Home/releases/download/v1.2.0/SideLinker-Mac-1.2.0-60-arm64.dmg.sha256)
 - [iPhone 和 iPad 版](https://apps.apple.com/app/sidelinker/id6760007015) · 建议搭配 1.2.0，需 iOS 或 iPadOS 18.2 或更高版本
 - [发布说明](https://github.com/wberry9813/SideLinker-Home/releases/tag/v1.2.0) · [使用指南与常见问题](docs/guide.md) · [飞书指南](https://vcn1p70mh4sm.feishu.cn/docx/COhQd5Ox5ocNKpx5YgEc9tK3njh)
 - 历史版本 · [1.1.0](https://github.com/wberry9813/SideLinker-Home/releases/tag/v1.1.0) · [1.0.5（含 Free）](https://github.com/wberry9813/SideLinker-Home/releases/tag/v1.0.5) · [1.1.0 Alpha 1](https://github.com/wberry9813/SideLinker-Home/releases/tag/mac-v1.1.0-alpha.1)
@@ -49,9 +49,9 @@ SideLinker 最适合这些场景：
 
 ## Mac 端安装
 
-1. 从上方下载完整 Mac ZIP 并解压。旧版的 NEW 提示会打开发布页，需手动升级。
-2. 结束连接并退出旧版。将 SideLinker Mac.app 拖入「应用程序」，同名时选「替换」。旧版名称不同时请勿同时运行。
-3. 保留偏好设置、钥匙串和 iCloud 数据，首次运行按系统提示授权。
+1. 从上方下载并打开 Mac DMG。旧版的 NEW 提示会打开发布页，需手动升级。
+2. 结束连接并退出旧版。将 SideLinker Mac.app 拖到窗口中的「应用程序」文件夹，同名时选「替换」。旧版名称不同时请勿同时运行。
+3. 保留偏好设置、钥匙串和 iCloud 数据，推出磁盘映像后，从「应用程序」启动，首次运行按系统提示授权。
 4. 启动后确认菜单栏出现 SideLinker 图标。
 5. 点击菜单栏图标，进入设置页。
 6. 建议开启开机自启，这样 Mac mini 重启后也能自动等待 iPad 连接。
