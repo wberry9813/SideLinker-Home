@@ -1,21 +1,22 @@
 # SideLinker
 
-[SideLinker 1.1.0 使用指南与常见问题](docs/guide.md) · 三种连接模式、扫码配对和故障排查
-
-SideLinker 是一个为无头 Mac mini 准备的 Sidecar 辅助工具。它解决的核心问题是：当 Mac mini 没有外接显示器时，如何更方便地把 iPad 作为唯一屏幕唤起、连接和管理。
-
-重要说明：无头 Mac mini 使用 iPad 作为唯一屏幕时，SideLinker 需要配合 BetterDisplay 创建并保持虚拟显示器。SideLinker 负责触发、连接和管理流程，BetterDisplay 负责提供无头环境下可用的虚拟屏幕。
-
-它由 Mac 端菜单栏应用和 iPad 端应用组成。Mac 端负责发现 iPad、建立随航连接、提供局域网控制接口和蓝牙信标；iPad 端负责发起唤醒、查看状态、完成配对，并在需要时触发连接或断开。
+用 iPhone 或 iPad 扩展 Mac 桌面。直连时，每台设备都有自己的画面，可在 Mac 菜单栏分别调整分辨率、重连或断开。iPad 还可使用「随航」和「Better 随航」。
 
 ## 下载
 
-- [下载 SideLinker Mac 1.1.0（42）](https://github.com/wberry9813/SideLinker-Home/releases/download/v1.1.0/SideLinker-Mac-1.1.0-build42-arm64.app.zip) · Apple Silicon，macOS 15.2 或更高版本 · [SHA256](https://github.com/wberry9813/SideLinker-Home/releases/download/v1.1.0/SideLinker-Mac-1.1.0-build42-arm64.app.zip.sha256)
-- [App Store 安装 iOS 1.1.0（42）](https://apps.apple.com/app/sidelinker/id6760007015)
-- [发布说明](https://github.com/wberry9813/SideLinker-Home/releases/tag/v1.1.0) · [旧版 1.0.5（含 Free）](https://github.com/wberry9813/SideLinker-Home/releases/tag/v1.0.5) · [Alpha 1 存档](https://github.com/wberry9813/SideLinker-Home/releases/tag/mac-v1.1.0-alpha.1)
-- [飞书文档](https://vcn1p70mh4sm.feishu.cn/wiki/X6CYwbIjgiivxUkjbLdc1Z5AnPd)。
+- **[下载 SideLinker Mac 1.2.0（60）](https://github.com/wberry9813/SideLinker-Home/releases/download/v1.2.0/SideLinker-Mac-1.2.0-60-arm64.app.zip)** · Apple 芯片，macOS 15.2 或更高版本 · [SHA256](https://github.com/wberry9813/SideLinker-Home/releases/download/v1.2.0/SideLinker-Mac-1.2.0-60-arm64.app.zip.sha256)
+- [iPhone 和 iPad 版](https://apps.apple.com/app/sidelinker/id6760007015) · 建议搭配 1.2.0，需 iOS 或 iPadOS 18.2 或更高版本
+- [发布说明](https://github.com/wberry9813/SideLinker-Home/releases/tag/v1.2.0) · [使用指南与常见问题](docs/guide.md) · [飞书指南](https://vcn1p70mh4sm.feishu.cn/docx/COhQd5Ox5ocNKpx5YgEc9tK3njh)
+- 历史版本 · [1.1.0](https://github.com/wberry9813/SideLinker-Home/releases/tag/v1.1.0) · [1.0.5（含 Free）](https://github.com/wberry9813/SideLinker-Home/releases/tag/v1.0.5) · [1.1.0 Alpha 1](https://github.com/wberry9813/SideLinker-Home/releases/tag/mac-v1.1.0-alpha.1)
+- 开发者资源 · [独立直连引擎的 GPLv3 对应源码及构建说明](https://github.com/wberry9813/SideLinker-Home/releases/download/mac-v1.2.0-review.60/SideLinker-Direct-Engine-1.2.0-56-source.zip)
 
-已安装 Mac 1.1.0 Alpha 1（42）无需重装。Better 随航基础功能继续免费，有效永久购买继续保留。请在配对后使用同一 iCloud 账号同步权益。
+建议先升级 Mac，再更新移动端。已安装同一份 Mac 1.2.0（60）审核包的用户无需重装。已有永久购买继续有效，使用同一 iCloud 账号同步权益。Better 随航基础功能继续免费。
+
+## 直连与随航
+
+直连需要开启 Mac 局域网控制和录屏权限。两端加入同一局域网，用系统相机扫描 Mac 菜单中的二维码配对。接入 USB 后优先使用有线，拔线时可切换到已就绪的 Wi-Fi 通道。后台邀请可能延迟，可在 120 秒内打开 App 继续连接。
+
+以下无头 Mac mini 场景主要介绍搭配 BetterDisplay 的 Better 随航。iPhone 仅支持直连，无需安装 BetterDisplay。
 
 ## 适用场景
 
@@ -29,9 +30,9 @@ SideLinker 最适合这些场景：
 - 你希望通过 USB、局域网、蓝牙近场等多种方式提高连接成功率。
 - 你愿意配合 BetterDisplay 使用虚拟屏幕，让无头 Mac mini 在没有实体显示器时也有可用显示输出。
 
-SideLinker 不是 Apple Sidecar 的替代品。它是一个辅助工具，用来更方便地触发和管理 macOS 自带的 Sidecar 能力。
+「随航」和「Better 随航」使用 macOS 自带的 Sidecar，直连独立工作。
 
-## 使用前准备
+## 使用 Apple 随航前的准备
 
 开始前请确认：
 
