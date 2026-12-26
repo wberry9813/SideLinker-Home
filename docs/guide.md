@@ -12,6 +12,14 @@ iPhone 使用「直连」。iPad 可以从下面三种方式中选择。
 
 **直连（Pro）**　不使用苹果随航时选这个。由 SideLinker 把 Mac 画面传到 iPhone 或 iPad，首次使用请按提示在 Mac 上允许屏幕录制。
 
+## Mac 版怎么安装或更新？
+
+1. 下载并打开 [SideLinker Mac 1.2.0（DMG）](https://github.com/wberry9813/SideLinker-Home/releases/download/v1.2.0/SideLinker-Mac-1.2.0-60-arm64.dmg)。更新前，先断开连接并退出旧版。
+2. 把窗口里的 SideLinker Mac.app 拖到「应用程序」文件夹。如果提示已有同名应用，选择「替换」。
+3. 等复制完成后，在访达中推出磁盘映像，再从「应用程序」打开 SideLinker Mac。顶部菜单栏会出现 SideLinker 图标。
+
+如果每次启动都要打开下载的 DMG，先确认 App 已拖入「应用程序」。需要回退时，可下载 [Mac 1.1.0（DMG）](https://github.com/wberry9813/SideLinker-Home/releases/download/v1.1.0/SideLinker-Mac-1.1.0-42-arm64.dmg)，按同样的步骤安装。请保留偏好设置和钥匙串。
+
 ## 第一次怎么连？
 
 1. 在 Mac 和移动设备上打开 SideLinker，连入同一局域网，按提示允许本地网络访问。使用直连时，在 Mac 菜单中开启「局域网控制」，按提示允许屏幕录制。
