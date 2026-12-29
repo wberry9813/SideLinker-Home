@@ -7,6 +7,7 @@
 - **[下载 SideLinker Mac 1.2.0（60）DMG](https://github.com/wberry9813/SideLinker-Home/releases/download/v1.2.0/SideLinker-Mac-1.2.0-60-arm64.dmg)** · Apple 芯片，macOS 15.2 或更高版本 · [SHA256](https://github.com/wberry9813/SideLinker-Home/releases/download/v1.2.0/SideLinker-Mac-1.2.0-60-arm64.dmg.sha256)
 - [iPhone 和 iPad 版](https://apps.apple.com/app/sidelinker/id6760007015) · 建议搭配 1.2.0，需 iOS 或 iPadOS 18.2 或更高版本
 - [发布说明](https://github.com/wberry9813/SideLinker-Home/releases/tag/v1.2.0) · [使用指南与常见问题](docs/guide.md) · [飞书指南](https://vcn1p70mh4sm.feishu.cn/docx/COhQd5Ox5ocNKpx5YgEc9tK3njh)
+- [1.3.0 预发布使用提示](docs/guide.md) · 当前稳定下载仍为 1.2.0。诊断报告可在发送前预览，详见[隐私政策](https://wberry9813.github.io/SideLinker-Home/privacy-zh.html)。
 - 历史版本 · [1.1.0](https://github.com/wberry9813/SideLinker-Home/releases/tag/v1.1.0) · [1.0.5（含 Free）](https://github.com/wberry9813/SideLinker-Home/releases/tag/v1.0.5) · [1.1.0 Alpha 1](https://github.com/wberry9813/SideLinker-Home/releases/tag/mac-v1.1.0-alpha.1)
 - 开发者资源 · [独立直连引擎的 GPLv3 对应源码及构建说明](https://github.com/wberry9813/SideLinker-Home/releases/download/mac-v1.2.0-review.60/SideLinker-Direct-Engine-1.2.0-56-source.zip)
 
