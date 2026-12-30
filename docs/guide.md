@@ -1,8 +1,8 @@
 # SideLinker 使用指南与常见问题
 
-## 1.3.0 使用提示（预发布）
+## 1.3.0 使用提示
 
-当前稳定版仍为 1.2.0。下面的功能适用于已经使用 1.3.0 的用户。旧版请继续参考后面的说明。
+建议先更新 Mac，再从 App Store 更新 iPhone 或 iPad。如果暂时看不到更新，请稍后再试。原配对可继续使用。
 
 **多设备直连**　在 Mac 勾选设备，点「连接所选设备」依次连接。若只有一台失败，可以只重试那台。结束使用时，点「全部断开」并确认。
 
@@ -14,9 +14,9 @@
 
 **在手机上检查 Mac 版本**　打开「设置 → 连接 → Mac 配对」。兼容的 Mac 有可用更新时，可以点「在 Mac 上下载更新」，核对目标和版本并确认。下载和校验完成后，仍需在 Mac 上手动安装。
 
-## 1.2.0 稳定版使用说明
+## 安装与连接
 
-适用于 SideLinker 1.2.0。Mac 需要 Apple 芯片和 macOS 15.2 或更高版本。iPhone 或 iPad 需要 iOS 或 iPadOS 18.2 或更高版本。建议先更新 Mac，再更新移动端，已有配对可继续使用。
+Mac 需要 Apple 芯片和 macOS 15.2 或更高版本。iPhone 或 iPad 需要 iOS 或 iPadOS 18.2 或更高版本。
 
 iPhone 使用「直连」。iPad 可以从下面三种方式中选择。
 
@@ -24,17 +24,17 @@ iPhone 使用「直连」。iPad 可以从下面三种方式中选择。
 
 **Better 随航（基础免费）**　以前用 BetterDisplay 的用户选这个。先在 Mac 上安装 BetterDisplay 并创建虚拟屏幕，再用苹果随航连接。
 
-**随航（Pro）**　想用苹果随航，又不想装 BetterDisplay？选这个，SideLinker 会自动创建虚拟屏幕。
+**随航（Pro）**　在 iPad 上使用苹果随航，无需安装 BetterDisplay。
 
 **直连（Pro）**　不使用苹果随航时选这个。由 SideLinker 把 Mac 画面传到 iPhone 或 iPad，首次使用请按提示在 Mac 上允许屏幕录制。
 
 ## Mac 版怎么安装或更新？
 
-1. 下载并打开 [SideLinker Mac 1.2.0（DMG）](https://github.com/wberry9813/SideLinker-Home/releases/download/v1.2.0/SideLinker-Mac-1.2.0-60-arm64.dmg)。更新前，先断开连接并退出旧版。
+1. 下载并打开 [SideLinker Mac 1.3.0（DMG）](https://github.com/wberry9813/SideLinker-Home/releases/download/v1.3.0/SideLinker-Mac-1.3.0-65-arm64.dmg)。更新前，先断开连接并退出旧版。
 2. 把窗口里的 SideLinker Mac.app 拖到「应用程序」文件夹。如果提示已有同名应用，选择「替换」。
 3. 等复制完成后，在访达中推出磁盘映像，再从「应用程序」打开 SideLinker Mac。顶部菜单栏会出现 SideLinker 图标。
 
-如果每次启动都要打开下载的 DMG，先确认 App 已拖入「应用程序」。需要回退时，可下载 [Mac 1.1.0（DMG）](https://github.com/wberry9813/SideLinker-Home/releases/download/v1.1.0/SideLinker-Mac-1.1.0-42-arm64.dmg)，按同样的步骤安装。请保留偏好设置和钥匙串。
+如果每次启动都要打开下载的 DMG，先确认 App 已拖入「应用程序」。需要回退时，可下载 [Mac 1.2.0（DMG）](https://github.com/wberry9813/SideLinker-Home/releases/download/v1.2.0/SideLinker-Mac-1.2.0-60-arm64.dmg)，按同样的步骤安装。请保留偏好设置和钥匙串。
 
 ## 第一次怎么连？
 
@@ -45,11 +45,11 @@ iPhone 使用「直连」。iPad 可以从下面三种方式中选择。
 
 ## 多台设备怎么用？
 
-Mac 菜单选择「直连」，在每台设备旁分别点「连接」。每台设备可以显示不同的 Mac 桌面，也可以单独调整分辨率、重连或断开。最多同时直连 6 台，实际流畅度取决于 Mac 和网络。切到随航或 Better 随航时，确认中断会结束当前所有直连。
+Mac 菜单选择「直连」，勾选一台或多台设备，点「连接所选设备」。每台设备可以显示不同的 Mac 桌面，也可以单独调整分辨率、重连或断开。最多同时直连 6 台，实际流畅度取决于 Mac 和网络。切到随航或 Better 随航时，确认中断会结束当前所有直连。
 
 - 设备不在列表里时，先打开移动端 App，再在 Mac 点「重新扫描」。点设备旁的移除按钮只从列表移除，仍保留配对。
 - 使用 USB 时，若同一设备的 Wi-Fi 备用通道已就绪，拔线可自动切到 Wi-Fi，插回后优先使用 USB。没有可用备用通道时，可能需要重新连接。
-- 短时间重连时，Mac 会尝试在 8 秒内复用原虚拟屏。主动断开后不会因为重新打开 App 而自动发起新连接。
+- 短暂断线后，SideLinker 会尝试恢复原来的画面。主动断开后不会因为重新打开 App 而自动发起新连接。
 
 ## 邀请和状态提醒有什么区别？
 
@@ -62,7 +62,7 @@ Mac 菜单选择「直连」，在每台设备旁分别点「连接」。每台�
 
 ### 更新后找不到原来的连接入口了，怎么办？
 
-如果以前在 Mac 上用 BetterDisplay 建过虚拟屏幕，在 iPad 首页选「Better 随航」，再点圆球。以前由 SideLinker 自动建屏的，选「随航」。已经配对的 Mac 可以先沿用，无需一开始就重新扫码。
+如果以前在 Mac 上用 BetterDisplay 建过虚拟屏幕，在 iPad 首页选「Better 随航」，再点圆球。平时直接使用苹果随航的，选「随航」。已经配对的 Mac 可以先沿用，无需一开始就重新扫码。
 
 ### 为什么配对成功了，iPad 还没显示桌面？
 

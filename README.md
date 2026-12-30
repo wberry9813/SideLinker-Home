@@ -4,14 +4,14 @@
 
 ## 下载
 
-- **[下载 SideLinker Mac 1.2.0（60）DMG](https://github.com/wberry9813/SideLinker-Home/releases/download/v1.2.0/SideLinker-Mac-1.2.0-60-arm64.dmg)** · Apple 芯片，macOS 15.2 或更高版本 · [SHA256](https://github.com/wberry9813/SideLinker-Home/releases/download/v1.2.0/SideLinker-Mac-1.2.0-60-arm64.dmg.sha256)
-- [iPhone 和 iPad 版](https://apps.apple.com/app/sidelinker/id6760007015) · 建议搭配 1.2.0，需 iOS 或 iPadOS 18.2 或更高版本
-- [发布说明](https://github.com/wberry9813/SideLinker-Home/releases/tag/v1.2.0) · [使用指南与常见问题](docs/guide.md) · [飞书指南](https://vcn1p70mh4sm.feishu.cn/docx/COhQd5Ox5ocNKpx5YgEc9tK3njh)
-- [1.3.0 预发布使用提示](docs/guide.md) · 当前稳定下载仍为 1.2.0。诊断报告可在发送前预览，详见[隐私政策](https://wberry9813.github.io/SideLinker-Home/privacy-zh.html)。
-- 历史版本 · [1.1.0](https://github.com/wberry9813/SideLinker-Home/releases/tag/v1.1.0) · [1.0.5（含 Free）](https://github.com/wberry9813/SideLinker-Home/releases/tag/v1.0.5) · [1.1.0 Alpha 1](https://github.com/wberry9813/SideLinker-Home/releases/tag/mac-v1.1.0-alpha.1)
-- 开发者资源 · [独立直连引擎的 GPLv3 对应源码及构建说明](https://github.com/wberry9813/SideLinker-Home/releases/download/mac-v1.2.0-review.60/SideLinker-Direct-Engine-1.2.0-56-source.zip)
+- **[下载 SideLinker Mac 1.3.0（65）DMG](https://github.com/wberry9813/SideLinker-Home/releases/download/v1.3.0/SideLinker-Mac-1.3.0-65-arm64.dmg)** · Apple 芯片，macOS 15.2 或更高版本 · [SHA256](https://github.com/wberry9813/SideLinker-Home/releases/download/v1.3.0/SideLinker-Mac-1.3.0-65-arm64.dmg.sha256)
+- [iPhone 和 iPad 版](https://apps.apple.com/app/sidelinker/id6760007015) · 建议搭配 1.3.0，需 iOS 或 iPadOS 18.2 或更高版本
+- [发布说明](https://github.com/wberry9813/SideLinker-Home/releases/tag/v1.3.0) · [使用指南与常见问题](docs/guide.md) · [飞书指南](https://vcn1p70mh4sm.feishu.cn/docx/COhQd5Ox5ocNKpx5YgEc9tK3njh)
+- [1.3 更新指南](docs/guide.md) · 支持批量直连、查看连接详情和修复随航。诊断报告可在发送前预览，详见[隐私政策](https://wberry9813.github.io/SideLinker-Home/privacy-zh.html)。
+- 历史版本 · [1.2.0](https://github.com/wberry9813/SideLinker-Home/releases/tag/v1.2.0) · [1.1.0](https://github.com/wberry9813/SideLinker-Home/releases/tag/v1.1.0) · [1.0.5（含 Free）](https://github.com/wberry9813/SideLinker-Home/releases/tag/v1.0.5) · [1.1.0 Alpha 1](https://github.com/wberry9813/SideLinker-Home/releases/tag/mac-v1.1.0-alpha.1)
+- 开发者资源 · [独立直连引擎的 GPLv3 对应源码及构建说明](https://github.com/wberry9813/SideLinker-Home/releases/download/mac-v1.3.0-review.62/SideLinker-Direct-Engine-1.3.0-62-source.zip)
 
-建议先升级 Mac，再更新移动端。已安装同一份 Mac 1.2.0（60）审核包的用户无需重装。已有永久购买继续有效，使用同一 iCloud 账号同步权益。Better 随航基础功能继续免费。
+建议先升级 Mac，再更新移动端。已安装同一份 Mac 1.3.0（65）审核包的用户无需重装。已有永久购买继续有效，使用同一 iCloud 账号同步权益。Better 随航基础功能继续免费。
 
 ## 直连与随航
 
@@ -44,7 +44,7 @@ SideLinker 最适合这些场景：
 - 如果使用 USB 连接，请使用稳定的数据线，并在 iPad 上完成“信任此电脑”。
 - iPad 端首次启动时，请允许蓝牙、局域网和通知权限。
 - Mac 端首次启动时，请允许必要的网络和蓝牙访问。
-- 如果 Mac mini 是无头使用，请先安装并配置 BetterDisplay 虚拟屏幕。
+- 如果使用「Better 随航」，请先安装并配置 BetterDisplay 虚拟屏幕。
 
 如果系统自带 Sidecar 无法手动连接，SideLinker 也无法绕过系统限制强行连接。
 
@@ -85,7 +85,7 @@ Mac 端启动后会做几件事：
 4. 扫描 Mac 端二维码。
 5. iPad 会保存 Mac 的局域网地址、端口和控制令牌。
 
-配对完成后，iPad 可以通过局域网直接向 Mac 发送连接、断开和状态查询请求。SideLinker 也会通过 Bonjour 自动发现 Mac，减少手动填写地址的需要。
+配对完成后，可在移动端查看 Mac 的连接状态、发起或断开连接。
 
 ## 连接方式
 
@@ -117,7 +117,7 @@ Mac 端启动后会做几件事：
 
 ### 蓝牙近场连接
 
-开启 Pro 近场功能后，iPad 靠近 Mac 时会广播近场信号，Mac 端检测到足够近的 RSSI 后可自动触发随航连接。
+开启近场感应重连后，将 iPad 靠近 Mac 可触发连接。
 
 这个功能适合无头 Mac mini：你只需要拿着 iPad 靠近 Mac，Mac 就能尝试把 iPad 变成屏幕。
 
@@ -140,7 +140,7 @@ Pro 购买在 iPad 端完成。购买或恢复后，Mac 端会通过 iCloud 自�
 
 ## BetterDisplay 与虚拟屏幕
 
-SideLinker 的无头 Mac mini 使用场景必须配合 BetterDisplay。SideLinker 可以帮助创建和管理虚拟屏幕，例如 `SideLinker-HD`，但虚拟显示能力由 BetterDisplay 提供。
+使用「Better 随航」时，需要先在 Mac 上安装并设置 BetterDisplay。使用「随航」和「直连」无需安装 BetterDisplay。
 
 适用场景：
 
@@ -219,20 +219,11 @@ SideLinker 使用这些权限来完成连接：
 - iCloud：用于同步配对信息、连接状态和 Pro 权益。
 - 通知：用于提醒随航连接状态变化。
 
-SideLinker 不读取屏幕内容，不上传用户文件，不采集浏览记录。
+直连时，Mac 会将所选屏幕的画面传到连接的设备。
 
-## 导出日志与反馈
+## 诊断与反馈
 
-如果遇到连接问题，请同时导出 Mac 端和 iPad 端日志，并附上：
-
-- Mac 型号和 macOS 版本。
-- iPad 型号和 iPadOS 版本。
-- SideLinker Mac 版本。
-- SideLinker iPad 版本。
-- 使用的连接方式：无线、USB、蓝牙近场或手动连接。
-- 问题发生的大概时间。
-
-这样可以更快判断问题出在系统 Sidecar、局域网发现、蓝牙链路、iCloud 同步还是 SideLinker 状态机。
+轻点首页状态提示查看连接过程和处理建议。需要反馈时，可在设置里预览脱敏报告并选择附件。要启用双端诊断，请重新扫码确认配对，只与可信设备配对。
 
 ## 法律与隐私
 
