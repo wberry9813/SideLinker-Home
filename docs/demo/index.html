@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-Hans"><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SideLinker 1.3.1 · 一台 Mac，两块屏幕</title><link rel="icon" href="media/icon.png">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf9f6;color:#19212d;font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}main,header,footer{width:min(1180px,92%);margin:auto}header,nav,footer,.brand,.row{display:flex;align-items:center;justify-content:space-between;gap:18px}header{height:82px}.brand{font-size:21px;font-weight:700;letter-spacing:-.7px;gap:10px}.brand img{width:36px;border-radius:24%}a{color:inherit;text-decoration:none}nav,footer{font-size:14px}nav a:hover,footer a:hover{text-decoration:underline}.hero{background:#f5eee6;position:relative;isolation:isolate;overflow:hidden;border-radius:30px;padding:6% 5%;min-height:400px;display:flex;align-items:center}.hero img{position:absolute;z-index:-1;right:-4%;width:67%;height:100%;object-fit:cover;mask-image:linear-gradient(90deg,transparent,#000 18%)}small{font-size:13px;letter-spacing:.09em;color:#285891;font-weight:650}h1,h2,h3,p{margin:0}h1{font-size:clamp(35px,4vw,54px);line-height:1.17;letter-spacing:-.045em;margin:16px 0}p{color:#505762}.hero p{font-size:clamp(14px,1.3vw,17px)}button{cursor:pointer;font:inherit;border:none;color:inherit;background:transparent;padding:0}.primary{font-weight:550;background:#19212d;color:white;border-radius:30px;font-size:15px;padding:12px 23px;margin-top:25px;display:inline-flex;align-items:center;gap:12px}button:hover{filter:brightness(1.2)}button:focus-visible,a:focus-visible{outline:3px solid #3274ca;outline-offset:3px}.row{margin:56px 0 22px}h2{font-size:clamp(26px,3vw,37px);line-height:1.35;letter-spacing:-.04em}.row span{font-size:14px;color:#69707a}.cards{display:grid;grid-template-columns:1.55fr 1fr;gap:22px}article{background:white;border-radius:25px;padding:30px;box-shadow:0 2px 12px #32302d06}h3{font-size:24px;letter-spacing:-.03em;margin:5px 0}article p{font-size:15px;min-height:55px}.poster{margin:22px 0 14px;position:relative;display:grid;place-items:center;border-radius:16px;width:100%;overflow:hidden;background:#e7edf2;height:clamp(300px,35vw,430px)}.poster img{position:absolute;height:92%;max-width:95%;object-fit:contain;border-radius:10px;box-shadow:0 8px 18px #172e4c1c}article+article .poster{background:#f1eae2}.poster b{position:absolute;bottom:15px;right:15px;border-radius:40px;padding:7px 14px;background:#171f2ee8;color:white;font-size:14px}.poster:hover{filter:brightness(.96)}.chapter{display:block;text-align:left;width:100%;padding:12px 0;border-bottom:1px solid #eceef1;font-size:15px}.chapter:last-child{border:0}.chapter span{font:14px ui-monospace,monospace;color:#315e95;margin-right:18px}.chapter:hover{color:#215cad}.notes{padding:42px 2px;font-size:14px;max-width:900px}.notes summary{cursor:pointer;font-weight:600;font-size:17px}.notes p{margin:10px 0}footer{border-top:1px solid #ddd;padding:24px 0 40px;color:#59626c}dialog{border:0;background:#151820;color:white;padding:0;border-radius:18px;max-width:95vw;overflow:hidden}dialog::backdrop{background:#080e17cf}video{display:block;max-width:92vw;max-height:77dvh}dialog div{display:flex;justify-content:space-between;align-items:center;padding:8px 16px;font-size:14px}dialog button{font-size:24px;width:40px;height:40px}
+@media(max-width:960px){.hero{min-height:330px;padding:4%}.cards{grid-template-columns:1.35fr 1fr}article{padding:20px}.hero img{right:-6%}}
+@media(min-width:761px) and (max-width:1100px){.hero img{height:auto;right:-2%;width:64%;mask-image:linear-gradient(90deg,transparent,#000 14%),linear-gradient(transparent,#000 12%,#000 86%,transparent);mask-composite:intersect}}@media(max-width:760px){header{height:68px}.brand{font-size:18px}.brand img{width:30px}nav{gap:12px;font-size:13px}.hero{display:block;text-align:center;padding:32px 0 0}.hero img{position:static;display:block;width:100%;height:auto;mask-image:linear-gradient(transparent,#000 20%)}.hero p{font-size:14px}.primary{margin:18px 0 0}.cards{grid-template-columns:1fr}.row{margin:34px 0 16px}.row span{display:none}.poster{height:auto;aspect-ratio:4/3}article+article .poster{height:390px;aspect-ratio:auto}article p{min-height:0}.notes{padding:25px 0}h3{font-size:21px}footer{font-size:12px}}
+#language{border:1px solid #cfcfcb;border-radius:24px;padding:5px 12px;color:#234e80}html:lang(en) .hero p{line-height:1.5}html:lang(en) .cards article{display:flex;flex-direction:column}html:lang(en) article p{flex:1}video::cue{background:#101927e6;color:white}
+@media(max-width:980px){html:lang(en) .hero p{font-size:13px}}
+@media(max-width:860px) and (min-width:761px){html:lang(en) .hero p{max-width:255px}}
+@media(max-width:490px){nav a[href="#setup"]{display:none}.chapter{font-size:14px}.chapter span{margin-right:9px}html:lang(en) .hero p{padding:0 8px}nav{gap:10px}.brand{gap:6px}#language{padding:5px 9px}}
+.strip{display:flex;gap:12px;overflow-x:auto;padding:5px 2px 12px;scroll-snap-type:x proximity}.strip button{flex-shrink:0;scroll-snap-align:start}.strip img{display:block;height:clamp(210px,25vw,335px);border-radius:12px}.strip.iPad img{height:clamp(200px,20vw,260px)}#screens h3{margin:22px 0 5px;font-size:18px}#gallery{margin-top:42px}html:lang(en) h3{text-wrap:balance}html:lang(en) .hero img{object-fit:contain}html:lang(en) .hero{background:#f5eee6}
+</style>
+<header><div class="brand"><img src="media/icon.png" alt="">SideLinker</div><nav><a href="#demo">真机演示</a><a href="#setup">体验条件</a><button id="language" lang="en">English</button></nav></header>
+<main>
+<section class="hero"><div><small>SideLinker　/　1.3.1</small><h1>一台 Mac mini，<br>两块随身屏幕。</h1><p>在 iPad 上编辑文档，用 iPhone 对照资料。<br>完成初始设置和配对后，无需外接显示器。</p>
+<button data-file="overview" class="primary"><svg width="13" height="15" viewBox="0 0 13 15" aria-hidden="true"><path fill="currentColor" d="M1 1L12 7.5L1 14Z"/></svg>观看概览　35 秒</button></div>
+<img src="media/hero.jpg" alt="Mac mini 连接 iPad 和 iPhone，分别显示访达和 Mac 菜单"></section>
+<div class="row" id="demo"><h2>在哪块屏幕上用，就在哪选。</h2><span>1.3.1 新功能　/　真机录屏</span></div>
+<div class="cards"><article><small>iPad　/　随航与直连</small><h3>轻点底栏，切换 Mac 应用</h3><p>随航时，用快捷键唤出触控栏上的应用图标。换成直连，仍然可以从左侧抽屉找到同一份设计稿。</p>
+<button class="poster" data-file="iPad" aria-label="播放 iPad 完整演示"><img src="media/iPad.jpg" alt="随航桌面的两份设计稿与底部应用栏"><b>▶　00:27</b></button>
+<button class="chapter" data-file="iPad" data-time="7"><span>00:07</span>唤出随航应用栏</button><button class="chapter" data-file="iPad" data-time="16"><span>00:16</span>从直连抽屉选择窗口</button></article>
+<article><small>iPhone　/　直连</small><h3>只把需要的窗口移过来</h3><p>同一个应用打开了两份设计稿？拉出应用抽屉，按标题和屏幕编号挑出其中一份。</p>
+<button class="poster" data-file="iPhone" aria-label="播放 iPhone 完整演示"><img src="media/iPhone.jpg" alt="iPhone 直连抽屉里的应用图标"><b>▶　00:25</b></button>
+<button class="chapter" data-file="iPhone" data-time="10"><span>00:10</span>展开应用抽屉</button><button class="chapter" data-file="iPhone" data-time="17"><span>00:17</span>按标题选窗，移到 iPhone</button></article></div>
+<h2 id="gallery"></h2><section id="screens"></section><details open class="notes" id="setup"><summary>体验条件</summary><p>在搭载 Apple 芯片的 Mac（macOS 15.2 或更高版本）和 iPhone 或 iPad（iOS 或 iPadOS 18.2 或更高版本）上安装 SideLinker 1.3.1。在同一局域网内，用系统相机扫描 Mac 菜单栏中的配对二维码。</p><p>多台设备同时显示不同的桌面时，请使用直连并在 Mac 上允许屏幕录制。允许辅助功能访问后，SideLinker 会尝试移动窗口，部分应用会限制窗口位置或尺寸。随航应用栏需使用支持随航的 iPad 并显示触控栏。直连和内置随航模式需 Pro 或有效试用。</p></details>
+</main><footer><span>SideLinker　·　1.3.1</span><a href="https://apps.apple.com/app/id6760007015">在 App Store 查看 ↗</a></footer>
+<dialog aria-labelledby="label"><div><strong id="label"></strong><button aria-label="关闭视频">×</button></div><video playsinline controls preload="none"></video></dialog>
+<dialog id="still"><div><strong id="caption"></strong><button type="button" id="dismiss">×</button></div><img style="display:block;max-width:92vw;max-height:78dvh;object-fit:contain" alt=""></dialog>
+<script>
+const still=document.querySelector('#still'),dismiss=document.querySelector('#dismiss');
+dismiss.onclick=()=>still.close();
+still.onclick=e=>{if(e.target===still)still.close()};
+const dictionary={"SideLinker 1.3.1 · 一台 Mac，两块屏幕": "SideLinker 1.3.1 · One Mac, two displays", "真机演示": "Demos", "体验条件": "Setup", "一台 Mac mini，": "One Mac mini.", "两块随身屏幕。": "Two displays.", "在 iPad 上编辑文档，用 iPhone 对照资料。": "Edit on iPad. Check references on iPhone.", "完成初始设置和配对后，无需外接显示器。": "After setup and pairing, no monitor is needed.", "观看概览　35 秒": "Watch overview · 35s", "Mac mini 连接 iPad 和 iPhone，分别显示访达和 Mac 菜单": "Mac mini with two designs on iPad and the window picker on iPhone", "在哪块屏幕上用，就在哪选。": "Choose a window right where you need it.", "1.3.1 新功能　/　真机录屏": "New in 1.3.1 · On-device demos", "iPad　/　随航与直连": "iPad / Sidecar and Direct", "轻点底栏，切换 Mac 应用": "Switch Mac apps from the Touch Bar", "随航时，用快捷键唤出触控栏上的应用图标。换成直连，仍然可以从左侧抽屉找到同一份设计稿。": "Use a shortcut to show the App Bar in Sidecar. In Direct, swipe in from the left and choose a document by title.", "播放 iPad 完整演示": "Play the full iPad demo", "随航桌面的两份设计稿与底部应用栏": "Two designs on iPad with the Sidecar App Bar below", "唤出随航应用栏": "Show the Sidecar App Bar", "从直连抽屉选择窗口": "Pick a window in Direct", "iPhone　/　直连": "iPhone / Direct", "只把需要的窗口移过来": "Bring one window to iPhone", "同一个应用打开了两份设计稿？拉出应用抽屉，按标题和屏幕编号挑出其中一份。": "Two designs open in one Mac app? Find the one you want by title and display number in the app drawer.", "播放 iPhone 完整演示": "Play the full iPhone demo", "iPhone 直连抽屉里的应用图标": "Mac apps in the Direct app drawer on iPhone", "展开应用抽屉": "Open the app drawer", "按标题选窗，移到 iPhone": "Move a window to iPhone", "在搭载 Apple 芯片的 Mac（macOS 15.2 或更高版本）和 iPhone 或 iPad（iOS 或 iPadOS 18.2 或更高版本）上安装 SideLinker 1.3.1。在同一局域网内，用系统相机扫描 Mac 菜单栏中的配对二维码。": "Install SideLinker 1.3.1 on a Mac with Apple silicon running macOS 15.2 or later and on an iPhone or iPad running iOS or iPadOS 18.2 or later. Join the same local network, then use Camera to scan the pairing code from the Mac menu bar.", "多台设备同时显示不同的桌面时，请使用直连并在 Mac 上允许屏幕录制。允许辅助功能访问后，SideLinker 会尝试移动窗口，部分应用会限制窗口位置或尺寸。随航应用栏需使用支持随航的 iPad 并显示触控栏。直连和内置随航模式需 Pro 或有效试用。": "To show different desktops on multiple devices, use Direct and allow screen recording on your Mac. With Accessibility access, SideLinker can try to move the selected window. Some apps restrict window size or placement. The Sidecar App Bar needs a compatible iPad with the Touch Bar visible. Direct and the built-in Sidecar mode require Pro or an active trial.", "在 App Store 查看 ↗": "View on the App Store ↗", "关闭视频": "Close video"};
+const modal=document.querySelector('dialog'), player=document.querySelector('video'), langButton=document.querySelector('#language');
+const walker=document.createTreeWalker(document.documentElement,NodeFilter.SHOW_TEXT);
+const entries=[];
+while(walker.nextNode()){
+ const node=walker.currentNode;
+ if(Object.hasOwn(dictionary,node.data))entries.push([node,'data',node.data]);
+}
+for(const el of document.querySelectorAll('[alt],[aria-label]')){
+ const attr=el.hasAttribute('alt')?'alt':'aria-label';
+ if(el.getAttribute(attr))entries.push([el,attr,el.getAttribute(attr)]);
+}
+let english=false;
+function translate(){
+ const forced=location.hash.slice(1).split('-')[0];
+ english=forced==='en'||(forced!=='zh'&&!navigator.language.startsWith('zh'));
+ document.documentElement.lang=english?'en':'zh-Hans';
+ for(const [node,attr,original] of entries){
+  const value=english?dictionary[original]:original;
+  if(attr==='data')node.data=value;else node.setAttribute(attr,value);
+ }
+ langButton.textContent=english?'简体中文':'English';
+ for(const img of document.querySelectorAll('.hero img, .poster img')){
+   if(!img.dataset.base)img.dataset.base=img.getAttribute('src').slice(0,-4);
+   img.src=img.dataset.base+(english?'EN':'')+'.jpg';
+ }
+ const pick=document.querySelector('[data-file=iPhone][data-time="17"] span'); pick.textContent=english?'00:14':'00:17';
+ const lists=document.querySelector('#screens');
+ lists.replaceChildren();
+ for(const [name,count] of [['iPhone',7],['iPad',8]]){
+   const heading=document.createElement('h3');heading.textContent=name;lists.append(heading);
+   const row=document.createElement('div');row.className='strip '+name;
+   for(let i=1;i<=count;i++){
+    let a=document.createElement('button'),img=new Image();
+    img.src='media/'+name+(english?'EN':'ZH')+i+'.jpg';
+    img.loading='lazy';img.alt=name+(english?' screenshot ':' 截图 ')+i;
+    a.onclick=()=>{
+      const preview=still.querySelector('img');preview.src=img.src;preview.alt=img.alt;
+      document.querySelector('#caption').textContent=img.alt;
+      dismiss.setAttribute('aria-label',english?'Close screenshot':'关闭截图');
+      still.showModal();
+    };a.append(img);row.append(a);
+   }lists.append(row);
+ }
+ document.querySelector('#gallery').textContent=english?'Screenshots':'商店截图';
+ langButton.lang=english?'zh-Hans':'en';
+}
+translate();
+langButton.onclick=()=>{history.replaceState(null,'',english?'#zh':'#en');translate()};
+for(const link of document.querySelectorAll('nav a'))link.onclick=e=>{
+ e.preventDefault();document.querySelector(link.hash).scrollIntoView();
+};
+window.addEventListener('hashchange',translate);
+for(const button of document.querySelectorAll('[data-file]'))button.onclick=()=>{
+ const {file,time}=button.dataset; if(english && file==='iPhone' && time==='17'){button.dataset.enTime='14'}
+ document.querySelector('#label').textContent=file==='overview'?(english?'SideLinker · Overview':'SideLinker · 概览'):file+(english?' · On-device demo':' · 真机演示');
+ player.src='media/'+file+(english?'EN':'')+'.mp4';
+ player.currentTime=Number((english && button.dataset.enTime)||time||0);modal.showModal();player.play().catch(()=>{});
+};
+modal.querySelector('button').onclick=()=>modal.close();
+modal.onclose=()=>{player.pause();player.removeAttribute('src');player.load()};
+modal.onclick=e=>{if(e.target===modal)modal.close()};
+</script></html>

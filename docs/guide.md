@@ -1,5 +1,7 @@
 # SideLinker 使用指南与常见问题
 
+[English guide](guide-en.md)
+
 ## 1.3.0 使用提示
 
 建议先更新 Mac，再从 App Store 更新 iPhone 或 iPad。如果暂时看不到更新，请稍后再试。原配对可继续使用。
