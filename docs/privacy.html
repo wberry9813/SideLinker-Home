@@ -108,7 +108,7 @@
 <body>
     <div class="glass-container">
         <h1>SideLinker Privacy Policy</h1>
-        <div class="subtitle">Effective December 29, 2026 · <a href="privacy-zh.html">简体中文</a></div>
+        <div class="subtitle">Effective December 31, 2026 · <a href="privacy-zh.html">简体中文</a></div>
 
         <p>The SideLinker developer listed on the App Store provides this policy for SideLinker and its Mac companion. It takes effect on publication.</p>
         <h2>Connecting your devices</h2>
@@ -118,6 +118,10 @@
         <p>During a Direct session, your Mac captures the selected display and sends its contents to the intended device over USB or the local network. Input such as pointer movements travels back to the Mac. Connect only to trusted devices and check what is visible on screen. The Mac uses saved pairing information to verify connections and temporary session keys to authenticate transport changes. Invitations and status notices do not contain screen images.</p>
         <p>For Direct invitations, the Mac writes an encrypted invitation to your private iCloud database. It contains the intended device identifier, invitation identifier, issue time and expiry time. Pairing credentials and the device identifier distinguish recipients. Sidecar notifications use the latest snapshot for the pairing, including the connection mode, state and time. New snapshots replace older ones. Invitations may be withdrawn or replaced. The 120-second waiting period does not set a deletion deadline for cloud records.</p>
         <p>Your device receives cloud change signals through Apple’s push service, reads the relevant data and decides locally whether to show a notification. You can turn Direct Invitations and Sidecar status notifications off separately under Settings → General → Connection Notifications. Turning off alerts does not delete existing records or cancel a pending connection request on the Mac.</p>
+        <h2>App drawer and windows</h2>
+        <p>When you use the Direct app drawer, your Mac sends app names, icons, running status, groups and display preferences to the paired device over an encrypted connection. For window selection, the device requests window titles, display numbers and temporary selection identifiers for the selected app. Titles may reveal document or web page names to anyone who can see the screen.</p>
+        <p>Favorites are stored on the mobile device. You authorize additional apps on your Mac. The device requests an app by identifier without submitting a file path. Hiding an app changes its visibility only. To revoke access to an added app, remove its authorization in the app list on your Mac.</p>
+
         <h2>Purchases and the free trial</h2>
         <p>Apple handles App Store transactions and payments. SideLinker checks Apple-signed evidence of Pro access. We do not need your Apple Account password or card number.</p>
         <p>When you claim, restore or verify a trial, your device sends Apple-signed app and transaction information as needed to our service hosted on Cloudflare. We use Apple DeviceCheck to check eligibility and prevent repeat claims. Our service sends short-lived device tokens to Apple to check a device flag and updates the flag as part of an eligible claim. An eligibility check can leave anti-replay records even if you do not complete the claim.</p>
